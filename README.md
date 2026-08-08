@@ -1,1 +1,2 @@
-# informations
+today I learned how devices communicate over a network, how IP and MAC addresses identify devices, how packets carry data, and how protocols such as TCP, UDP, HTTP, and HTTPS are used in communication.
+I also practiced basic Linux commands such as: ip addr, ip link, ping, and ss.
